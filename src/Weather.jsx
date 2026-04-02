@@ -59,17 +59,16 @@ export default function Weather() {
       </main>
 
       <footer>
-        Coded by
+        Coded with 🩵 by
         <a href="https://github.com/jellomoon" target="_blank">
           Mona Beyersdorf
         </a>
-        , is
-        <a href="https://github.com/jellomoon/Donnerwetter-App" target="_blank">
+        |
+        <a
+          href="https://github.com/jellomoon/react-weather-app"
+          target="_blank"
+        >
           open-sourced on GitHub
-        </a>
-        and
-        <a href="https://donnerwetter.netlify.app/" target="_blank">
-          hosted on Netlify
         </a>
       </footer>
     </div>
